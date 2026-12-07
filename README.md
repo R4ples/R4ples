@@ -55,7 +55,6 @@
 | Proyek | Deskripsi | Tech | Link |
 |---|---|---|---|
 | ecommerce-pupuk-pestisida| Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida. | React, Prisma, Supabase, Node.js, TailwindCSS, Vercel | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
-| **[Proyek 2]** | [Deskripsi singkat] | Express, React | [Demo](#) / [Repo](#) |
 | Fullstack-UNAMA-Tugas-2 | Belajar Styling CSS | HTML, CSS | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-2.git) |
 | Fullstack-UNAMA-Tugas-1 | Portofolio dasar | HTML | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-1.git) |
 
