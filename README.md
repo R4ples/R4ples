@@ -8,7 +8,7 @@
 
 <!-- ======================= TYPING ======================= -->
 <p align="center">
-  <a href="https://github.com/workspace054">
+  <a href="https://github.com/R4ples">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=820&lines=Lulusan+SISTEM+INFORMASI+-+UNIVERSITAS+DINAMIKA+BANGSA;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
   </a>
 </p>
@@ -61,23 +61,6 @@
 
 
 ---                              
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=workspace054&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=workspace054&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=workspace054&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=workspace054&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
-
----
 
 ## Contribution Activity
 
