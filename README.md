@@ -9,7 +9,7 @@
 <!-- ======================= TYPING ======================= -->
 <p align="center">
   <a href="https://github.com/R4ples">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=820&lines=Lulusan+SISTEM+INFORMASI+-+UNIVERSITAS+DINAMIKA+BANGSA;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=820&lines=SISTEM+INFORMASI+-+UNIVERSITAS+DINAMIKA+BANGSA;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@
 
 ## Tentang Saya
 
-- **Pendidikan:** Lulusan Sistem Informasi, Universitas Dinamika Bangsa
+- **Pendidikan:** Sistem Informasi, Universitas Dinamika Bangsa
 - **Tugas akhir:** ecommerce-pupuk-pestisida, Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
 - **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API, Vercel
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
