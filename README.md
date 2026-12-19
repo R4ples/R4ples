@@ -1,6 +1,6 @@
 <!-- ======================= BANNER ======================= -->
 <p align="center">
-  <img src="./banner.jpg" alt="Chainsaw Man" width="100%" />
+  <img src="./Banner.gif" alt="Cat" width="100%" />
 </p>
 
 <h1 align="center">Arif Ramadhan Syahnaya</h1>
