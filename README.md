@@ -84,11 +84,9 @@
   </picture>
 </p>
 
+
 ---
 
-<p align="center">
-  <img src="./banner-atas.jpg" alt="Banner" width="100%" />
-</p>
 
 <p align="center">
   <i>"Make it work, make it right, make it fast."</i>
