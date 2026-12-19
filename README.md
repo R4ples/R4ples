@@ -52,12 +52,25 @@
 
 ## Proyek Unggulan
 
-| Proyek | Deskripsi | Tech | Link |
-|---|---|---|---|
-| ecommerce-pupuk-pestisida| Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida. | React, Prisma, Supabase, Node.js, TailwindCSS, Vercel | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
-| unama-batch-2-8040230054-ArifRamadhanSyahnaya | Tugas 14 materi | HTML, CSS, JavaScript, Tailwind CSS, Node.js, React | [Repo](https://github.com/R4ples/unama-batch-2-8040230054-ArifRamadhanSyahnaya.git)|
-| Fullstack-UNAMA-Tugas-2 | Belajar Styling CSS | HTML, CSS | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-2.git) |
-| Fullstack-UNAMA-Tugas-1 | Portofolio dasar | HTML | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-1.git) |
+<table>
+<tr>
+<td align="center">
+  <a href="https://github.com/R4ples/ecommerce-pupuk-pestisida"><img src="./project-cards/ecommerce-pupuk-pestisida.svg" width="420" alt="ecommerce-pupuk-pestisida" /></a><br/>
+  <a href="https://ecommerce-pupuk-pestisida.vercel.app/">Live Demo</a>
+</td>
+<td align="center">
+  <a href="https://github.com/R4ples/unama-batch-2-8040230054-ArifRamadhanSyahnaya"><img src="./project-cards/unama-batch-2.svg" width="420" alt="unama-batch-2" /></a>
+</td>
+</tr>
+<tr>
+<td align="center">
+  <a href="https://github.com/R4ples/Fullstack-UNAMA-Tugas-2"><img src="./project-cards/Fullstack-UNAMA-Tugas-2.svg" width="420" alt="Fullstack-UNAMA-Tugas-2" /></a>
+</td>
+<td align="center">
+  <a href="https://github.com/R4ples/Fullstack-UNAMA-Tugas-1"><img src="./project-cards/Fullstack-UNAMA-Tugas-1.svg" width="420" alt="Fullstack-UNAMA-Tugas-1" /></a>
+</td>
+</tr>
+</table>
 
 
 ---
