@@ -1,6 +1,6 @@
 <!-- ======================= BANNER ======================= -->
 <p align="center">
-  <img src="./Banner.gif" alt="Cat" width="100%" />
+  <img src="./mario.gif" alt="Cat" width="100%" />
 </p>
 
 <h1 align="center">Arif Ramadhan Syahnaya</h1>
