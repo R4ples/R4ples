@@ -1,18 +1,15 @@
-<!-- ======================= HEADER ======================= -->
+<!-- ======================= BANNER ======================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:21262d&height=190&section=header&text=Arif%20Ramadhan%20Syahnaya&fontSize=34&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=FullStack%20Web%20Developer&descSize=16&descColor=8b949e&descAlignY=58" alt="Header" width="100%" />
+  <img src="./banner.jpg" alt="Chainsaw Man" width="100%" />
 </p>
 
-<!-- Opsional: banner lama kamu, aktifkan lagi kalau mau
-<p align="center">
-  <img src="./banner.jpg" alt="Banner" width="100%" />
-</p>
--->
+<h1 align="center">Arif Ramadhan Syahnaya</h1>
+<p align="center"><b>FullStack Web Developer</b></p>
 
 <!-- ======================= TYPING ======================= -->
 <p align="center">
   <a href="https://github.com/R4ples">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Sistem+Informasi+-+Universitas+Dinamika+Bangsa;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=820&lines=SISTEM+INFORMASI+-+UNIVERSITAS+DINAMIKA+BANGSA;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,30 +17,29 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=R4ples&label=Profile+Views&style=flat-square&color=21262d&labelColor=161b22" alt="Profile Views" />
   <a href="https://github.com/R4ples?tab=followers"><img src="https://img.shields.io/github/followers/R4ples?label=Followers&style=flat-square&logo=github&logoColor=white&labelColor=161b22&color=21262d&cacheSeconds=300" alt="Followers" /></a>
-  <a href="https://github.com/R4ples?tab=repositories"><img src="https://img.shields.io/github/stars/R4ples?label=Stars&style=flat-square&logo=github&logoColor=white&labelColor=161b22&color=21262d&cacheSeconds=300" alt="Stars" /></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=flat-square&labelColor=161b22" alt="Open to Work" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/LINKEDIN-KAMU"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:EMAIL@GMAIL.COM"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://PORTOFOLIO-KAMU.vercel.app"><img src="https://img.shields.io/badge/Portfolio-21262d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://instagram.com/IG-KAMU"><img src="https://img.shields.io/badge/Instagram-21262d?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/LINKEDIN-KAMU"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:EMAIL@GMAIL.COM"><img src="https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://PORTOFOLIO-KAMU.vercel.app"><img src="https://img.shields.io/badge/Portfolio-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://instagram.com/IG-KAMU"><img src="https://img.shields.io/badge/Instagram-21262d?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 </p>
 
 ---
 
-## 👨‍💻 Tentang Saya
+## Tentang Saya
 
-- 🎓 **Pendidikan:** Sistem Informasi, Universitas Dinamika Bangsa
-- 🌱 **Tugas akhir:** [ecommerce-pupuk-pestisida](https://github.com/R4ples/ecommerce-pupuk-pestisida), sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
-- 📚 **Sedang dipelajari:** React, Node.js, JavaScript, REST API, Vercel
-- 🎯 **Fokus:** Pengembangan web full-stack dan deployment aplikasi
-- 📫 **Kontak:** [EMAIL@GMAIL.COM](mailto:EMAIL@GMAIL.COM)
+- **Pendidikan:** Sistem Informasi, Universitas Dinamika Bangsa
+- **Tugas akhir:** ecommerce-pupuk-pestisida, Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
+- **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API, Vercel
+- **Fokus:** Pengembangan web full-stack dan deployment aplikasi
+- **Kontak:** allbertomarcellus33@gmailL.com
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Kategori | Teknologi |
 |:--|:--|
@@ -54,55 +50,21 @@
 
 ---
 
-## 📊 Statistik GitHub
+## Proyek Unggulan
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=R4ples&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4ples&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=6" alt="Top Languages" />
-</p>
+| Proyek | Deskripsi | Tech | Link |
+|---|---|---|---|
+| ecommerce-pupuk-pestisida| Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida. | React, Prisma, Supabase, Node.js, TailwindCSS, Vercel | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
+| unama-batch-2-8040230054-ArifRamadhanSyahnaya | Tugas 14 materi | HTML, CSS, JavaScript, Tailwind CSS, Node.js, React | [Repo](https://github.com/R4ples/unama-batch-2-8040230054-ArifRamadhanSyahnaya.git)|
+| Fullstack-UNAMA-Tugas-2 | Belajar Styling CSS | HTML, CSS | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-2.git) |
+| Fullstack-UNAMA-Tugas-1 | Portofolio dasar | HTML | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-1.git) |
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=R4ples&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
----
-
-## 🚀 Proyek Unggulan
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/R4ples/ecommerce-pupuk-pestisida">ecommerce-pupuk-pestisida</a></h3>
-      <p>Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida.</p>
-      <p><code>React</code> <code>Prisma</code> <code>Supabase</code> <code>Node.js</code> <code>TailwindCSS</code> <code>Vercel</code></p>
-      <p><a href="https://ecommerce-pupuk-pestisida.vercel.app/">🌐 Demo</a> · <a href="https://github.com/R4ples/ecommerce-pupuk-pestisida">📂 Repo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/R4ples/unama-batch-2-8040230054-ArifRamadhanSyahnaya">unama-batch-2-8040230054</a></h3>
-      <p>Kumpulan tugas materi fullstack (Tugas 14).</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>React</code></p>
-      <p><a href="https://github.com/R4ples/unama-batch-2-8040230054-ArifRamadhanSyahnaya">📂 Repo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/R4ples/Fullstack-UNAMA-Tugas-2">Fullstack-UNAMA-Tugas-2</a></h3>
-      <p>Belajar styling CSS.</p>
-      <p><code>HTML</code> <code>CSS</code></p>
-      <p><a href="https://github.com/R4ples/Fullstack-UNAMA-Tugas-2">📂 Repo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/R4ples/Fullstack-UNAMA-Tugas-1">Fullstack-UNAMA-Tugas-1</a></h3>
-      <p>Portofolio dasar.</p>
-      <p><code>HTML</code></p>
-      <p><a href="https://github.com/R4ples/Fullstack-UNAMA-Tugas-1">📂 Repo</a></p>
-    </td>
-  </tr>
-</table>
 
 ---
 
-## 🐍 Contribution Activity
+## Contribution Activity
+
+### Snake
 
 <p align="center">
   <picture>
@@ -111,6 +73,8 @@
     <img alt="Snake animation" src="https://raw.githubusercontent.com/R4ples/R4ples/snake-output/github-snake.svg" />
   </picture>
 </p>
+
+### Pac-Man
 
 <p align="center">
   <picture>
@@ -123,9 +87,9 @@
 ---
 
 <p align="center">
-  <i>"Make it work, make it right, make it fast."</i>
+  <img src="./banner-atas.jpg" alt="Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,100:161b22&height=100&section=footer" alt="Footer" width="100%" />
+  <i>"Make it work, make it right, make it fast."</i>
 </p>
