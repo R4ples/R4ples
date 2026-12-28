@@ -24,7 +24,7 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <br>
 
 <h3>About Me</h3>
-<img align="right" src="https://otilijamo.com/wp-content/uploads/2025/11/glass_speedUp.gif" alt="R4ples profile side image" width="270" />
+<img align="right" src="https://raw.githubusercontent.com/gist/abhirampai/ce94b0b8345cd969d3cf997578487cdd/raw/b2dc51d4421db9d4a5a17be817e07dc8ad1e3375/hello.gif" alt="R4ples profile side image" width="270" />
 
 - Social media enthusiast with 80K+ followers, sharing tech and coding content
 - Coding almost every day and consistently building projects to improve my skills
