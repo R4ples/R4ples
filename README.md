@@ -138,10 +138,3 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
   </picture>
 </p>
 
-
----
-
-
-<p align="center">
-  <i>"Holla Migos"</i>
-</p>
