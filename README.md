@@ -24,7 +24,7 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <br>
 
 <h3>About Me</h3>
-<img align="right" src="https://raw.githubusercontent.com/gist/abhirampai/ce94b0b8345cd969d3cf997578487cdd/raw/b2dc51d4421db9d4a5a17be817e07dc8ad1e3375/hello.gif" alt="R4ples profile side image" width="270" />
+<img align="right" src="https://external-preview.redd.it/ppe1ehTd51d4XuJR5XNXTP5-wDTT6iUGUQXBVvVbYEw.gif?width=480&format=mp4&s=605a1538daaa2d0ca5c7d8ade1f8f840a943a0aa" width="270" />
 
 - Social media enthusiast with 80K+ followers, sharing tech and coding content
 - Coding almost every day and consistently building projects to improve my skills
