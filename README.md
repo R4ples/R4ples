@@ -116,18 +116,6 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <!-- <img src="./img/footer.jpg" alt="fatkhurrhn footer" width="100%" /> -->
 ---
 
-## Proyek Unggulan
-
-| Proyek | Deskripsi | Tech | Link |
-|---|---|---|---|
-| ecommerce-pupuk-pestisida| Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida. | React, Prisma, Supabase, Node.js, TailwindCSS, Vercel | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
-| unama-batch-2-8040230054-ArifRamadhanSyahnaya | Tugas 14 materi | HTML, CSS, JavaScript, Tailwind CSS, Node.js, React | [Repo](https://github.com/R4ples/unama-batch-2-8040230054-ArifRamadhanSyahnaya.git)|
-| Fullstack-UNAMA-Tugas-2 | Belajar Styling CSS | HTML, CSS | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-2.git) |
-| Fullstack-UNAMA-Tugas-1 | Portofolio dasar | HTML | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-1.git) |
-
-
----
-
 ## Contribution Activity
 
 ### Snake
@@ -155,5 +143,5 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 
 
 <p align="center">
-  <i>"Make it work, make it right, make it fast."</i>
+  <i>"Holla Migos"</i>
 </p>
