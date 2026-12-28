@@ -24,7 +24,7 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <br>
 
 <h3>About Me</h3>
-<img align="right" src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="270" />
+<img align="right" src="https://github.com/fatkhurrhn/fatkhurrhn/blob/main/img/ngetik.webp?raw=true" width="270" />
 
 - Coding almost every day and consistently building projects to improve my skills
 - Enjoy using AI to learn new concepts  and explore new possibilities
