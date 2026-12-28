@@ -24,7 +24,7 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <br>
 
 <h3>About Me</h3>
-<img align="right" src="https://external-preview.redd.it/ppe1ehTd51d4XuJR5XNXTP5-wDTT6iUGUQXBVvVbYEw.gif?width=480&format=mp4&s=605a1538daaa2d0ca5c7d8ade1f8f840a943a0aa" width="270" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="270" />
 
 - Social media enthusiast with 80K+ followers, sharing tech and coding content
 - Coding almost every day and consistently building projects to improve my skills
