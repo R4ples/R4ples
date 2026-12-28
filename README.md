@@ -116,6 +116,8 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <!-- <img src="./img/footer.jpg" alt="fatkhurrhn footer" width="100%" /> -->
 ---
 
+
+
 ## Contribution Activity
 
 ### Snake
@@ -138,3 +140,5 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
   </picture>
 </p>
 
+
+---
