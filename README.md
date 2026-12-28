@@ -1,53 +1,119 @@
-<!-- ======================= BANNER ======================= -->
-<p align="center">
-  <img src="./globe.gif" alt="Cat" width="100%" />
-</p>
+<!-- <img src="./img/banner.jpg" alt="fatkhurrhn banner" width="100%" /> -->
 
-<h1 align="center">Arif Ramadhan Syahnaya</h1>
-<p align="center"><b>FullStack Web Developer</b></p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=38&text=Welcome%20to%20My%20GitHub%20Universe&fontSize=31&fontColor=8DBA8E&fontAlignY=70&animation=fadeIn" alt="Welcome to My GitHub Universe" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=8DBA8E&height=1&section=header" width="100%" alt="Green divider" />
+</div>
 
-<!-- ======================= TYPING ======================= -->
 <p align="center">
-  <a href="https://github.com/R4ples">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=820&lines=SISTEM+INFORMASI+-+UNIVERSITAS+DINAMIKA+BANGSA;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- ======================= BADGES ======================= -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=R4ples&label=Profile+Views&style=flat-square&color=21262d&labelColor=161b22" alt="Profile Views" />
-  <a href="https://github.com/R4ples?tab=followers"><img src="https://img.shields.io/github/followers/R4ples?label=Followers&style=flat-square&logo=github&logoColor=white&labelColor=161b22&color=21262d&cacheSeconds=300" alt="Followers" /></a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=flat-square&labelColor=161b22" alt="Open to Work" />
+I’m currently an Information Systems student focusing on Full-Stack Development while continuously improving my coding skills and exploring modern technologies. My learning journey is centered around building web and mobile applications, with a growing interest in cross-platform development using Flutter, where I enjoy turning ideas into simple, functional mini projects and real-world solutions. I also like using AI to explore new things, speed up my learning process, and experiment with innovative ideas in development.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/LINKEDIN-KAMU"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:EMAIL@GMAIL.COM"><img src="https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://PORTOFOLIO-KAMU.vercel.app"><img src="https://img.shields.io/badge/Portfolio-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://instagram.com/IG-KAMU"><img src="https://img.shields.io/badge/Instagram-21262d?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=fatkhurrhn&style=for-the-badge&color=6B8E6E&label=Profile+Views" alt="Profile views" />
+  <a href="mailto:muhammadthursina123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D9897E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3F4F44" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/fatkhurrhn/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7AA2E3?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=3F4F44" alt="LinkedIn" /></a>
+
+
+<!-- <p align="center"> -->
+  <!-- <img src="https://komarev.com/ghpvc/?username=fatkhurrhn&style=for-the-badge&color=6B8E6E&label=Profile+Views" alt="Profile views" /> -->
+  <!-- <img src="https://img.shields.io/badge/Social-80K+-6B8E6E?style=for-the-badge&label=Followers ig&color=D9897E&labelColor=3F4F44" /> -->
+   <!-- <img src="https://img.shields.io/github/followers/fatkhurrhn?style=for-the-badge&color=D9897E&labelColor=3F4F44&label=Followers" alt="GitHub followers" /> -->
+<!-- </p> -->
+
+<br>
+
+<h3>About Me</h3>
+<img align="right" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExejAwNTY2bzBlM2t3ZzhlOWJnMTA1MG1nMTlrcW80NmY4N3p2c2NlMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GYtblmdLnemlO/giphy.gif" alt="fatkhurrhn profile side image" width="270" />
+
+- Social media enthusiast with 80K+ followers, sharing tech and coding content
+- Coding almost every day and consistently building projects to improve my skills
+- Enjoy using AI to learn new concepts  and explore new possibilities
+- Love turning ideas into real applications that are useful and user-friendly
+- Growing through hands-on projects, self-learning, and experimentation
+- Always learning new tools, frameworks, and best practices in development
+
+<br clear="right" />
+
+<!-- <h3>What I'm Building Toward</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Direction</strong>
+      <ul>
+        <li>Scalable web and mobile applications with clean UI and solid backend systems</li>
+        <li>Cross-platform apps using Flutter for fast and consistent user experiences</li>
+        <li>Using AI to enhance features, automate tasks, and explore smarter solutions</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Current Focus</strong>
+      <ul>
+        <li>Full-stack development (frontend, backend, and API integration)</li>
+        <li>Building mini projects with Flutter to strengthen mobile development skills</li>
+        <li>Exploring AI tools to speed up development and learn new concepts</li>
+      </ul>
+    </td>
+  </tr>
+</table> -->
+
+<h3>Tech Garden</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Filament-F59E0B?style=for-the-badge&logo=laravel&logoColor=white" alt="Filament" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Chat_Bot-4A90E2?style=for-the-badge&logo=chatbot&logoColor=white" alt="Chat Bot" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
----
+<!-- <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=8DBA8E&height=1&section=header" width="100%" alt="Green divider" />
+</div> -->
 
-## Tentang Saya
+<!-- <h3>Daily Commit</h3>
+<p>
+<a href="https://fatkhurrhn.vercel.app/">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=fatkhurrhn&theme=github-compact&radius=16" height="auto" alt="by fatkhurhhn"/>
+</a>
+</p> -->
 
-- **Pendidikan:** Sistem Informasi, Universitas Dinamika Bangsa
-- **Tugas akhir:** ecommerce-pupuk-pestisida, Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
-- **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API, Vercel
-- **Fokus:** Pengembangan web full-stack dan deployment aplikasi
-- **Kontak:** allbertomarcellus33@gmailL.com
+<!-- <h3>Forest Activity</h3>
 
----
+<table align="center">
+  <tr>
+    <td width="49%" valign="top">
+      <img width="100%" src="https://ghstats.dev/api/card?username=fatkhurrhn&bg=0D1117&text=A8B3A9&title_color=8DBA8E&icon_color=D6A85E&hide_border=true&show_icons=true&show_ring=false&hide=issues%2Cprs" alt="GitHub forest log" />
+    </td>
+    <td width="2%"></td>
+    <td width="49%" valign="top">
+      <img width="100%" src="https://ghstats.dev/api/langs?username=kamachiii&layout=bar&max_langs=6&bg=0D1117&text=A8B3A9&title_color=8DBA8E&icon_color=D6A85E&hide_border=true&custom_title=Language%20Garden" alt="Language garden" />
+      <br/>
+      <img width="100%" src="https://streak-stats.demolab.com?user=fatkhurrhn&theme=dark&hide_border=true&background=0D1117&ring=8DBA8E&fire=D6A85E&currStreakLabel=8DBA8E&sideNums=D6A85E&currStreakNum=D6A85E&dates=A8B3A9&sideLabels=A8B3A9&card_height=250" alt="GitHub streak stats" />
+    </td>
+  </tr>
+</table> -->
 
-## Tech Stack
-
-| Kategori | Teknologi |
-|:--|:--|
-| **Frontend** | <img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-21262d?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Bootstrap-21262d?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" /> <img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> |
-| **Backend** | <img src="https://img.shields.io/badge/Laravel-21262d?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" /> <img src="https://img.shields.io/badge/PHP-21262d?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" /> <img src="https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-21262d?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> |
-| **Database** | <img src="https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /> |
-| **Deployment & Tools** | <img src="https://img.shields.io/badge/Vercel-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /> <img src="https://img.shields.io/badge/Railway-21262d?style=flat-square&logo=railway&logoColor=white" alt="Railway" /> <img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Laragon-21262d?style=flat-square&logoColor=white" alt="Laragon" /> |
-
+<!-- <img src="./img/footer.jpg" alt="fatkhurrhn footer" width="100%" /> -->
 ---
 
 ## Proyek Unggulan
