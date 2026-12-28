@@ -26,7 +26,6 @@ I’m currently an Information Systems student focusing on Full-Stack Developmen
 <h3>About Me</h3>
 <img align="right" src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="270" />
 
-- Social media enthusiast with 80K+ followers, sharing tech and coding content
 - Coding almost every day and consistently building projects to improve my skills
 - Enjoy using AI to learn new concepts  and explore new possibilities
 - Love turning ideas into real applications that are useful and user-friendly
